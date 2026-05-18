@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CJM launcher: teal tile + briefcase + spark (matches LandingScreen) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" rx="224" fill="#2EC4B6"/>
+  <!-- Spark -->
+  <circle cx="708" cy="268" r="76" fill="#F5D547" stroke="#0B1220" stroke-width="18"/>
+  <!-- Briefcase (white) -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="272" y="420" width="480" height="360" rx="56" ry="56"/>
+    <path d="M352 420V300c0-70 56-126 126-126h68c70 0 126 56 126 126v120"/>
+  </g>
+</svg>
